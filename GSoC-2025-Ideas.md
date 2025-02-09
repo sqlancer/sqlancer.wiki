@@ -85,3 +85,15 @@ To address these challenges, the project will design and implement an intelligen
 - **Difficulty**: Hard
 - **Expected outcomes**: An LLM agent that can automatically deploy the DBMS and start SQLancer testing
 - **Potential mentors**: [@suyZhong](https://github.com/suyZhong)
+
+## Integrating Published Testing Approaches into SQLancer
+
+Various effective automated testing approaches for database systems [such as Differential Query Execution (DQE)](https://ieeexplore.ieee.org/document/10172736) have been published, but not integrated into SQLancer. The goal of this project is to integrate DQE and potentially also other testing approaches into SQLancer.
+
+The integration should happen while minimizing invasive changes to the existing architecture and aiming to make it easier to integrate future approaches. Thus, this project will require understanding SQLancer's architecture and how existing approaches could be elegantly integrated.
+
+- **Required skills**: Java programming skills. SQL knowledge is not necessary
+- **Expected size**: 175 hours
+- **Difficulty**: Medium
+- **Expected outcomes**: Integration of DQE and potentially other automated testing approaches 
+- **Potential mentors**: 
