@@ -62,3 +62,26 @@ The goal of this project is to design and implement a common connection mechanis
 - **Difficulty**: Medium
 - **Expected outcomes**: A unified connection component and more implementations of common test oracles 
 - **Potential mentors**: [@malwaregarry](https://github.com/malwaregarry)
+
+## Supporting Automated Scripts for DBMS Deployment
+SQLancer is a tool to automatically test Database Management Systems, but setting up the corresponding DBMS instances for testing demands significant manual effort. Beginners often find it challenging to navigate the process, which involves carefully reading documentation to build and start the server, followed by configuring SQLancer to initiate fuzzing.
+
+The goal of this project is to develop a suite of automation scripts that streamline the entire process: automatically building DBMSs, starting them, configuring SQLancer, and launching tests. Docker is a potential solution. Additionally, providing these unified deployment scripts can make the bug reproduction both simpler and more reliable.
+
+- **Required skills**: Moderate Docker and Unix/Linux familiarity. SQL or Java knowledge is not necessary
+- **Expected size**: Either 90 or 175 hours
+- **Difficulty**: Easy
+- **Expected outcomes**: Scripts to deploy the DBMS and start SQLancer testing
+- **Potential mentors**: [@suyZhong](https://github.com/suyZhong)
+
+## Automating Testing Workflow of SQLancer
+
+SQLancer supports close to 20 database systems (see the subdirectories with the relevant database names at [src/sqlancer](https://github.com/sqlancer/sqlancer/tree/master/src/sqlancer)); however, testing a new DBMS demands manual tasks such as building the system, starting the DBMS server, running SQLancer to execute tests, and subsequently reporting any discovered bugs.
+
+To address these challenges, the project will design and implement an intelligent automation tool--potentially leveraging a large language model (LLM) agent--that delivers a push-button testing procedure. This tool will automatically build and initiate the DBMS server according to its documentation, run SQLancer tests, and generate bug reports automatically.
+
+- **Required skills**: Moderate Python programming skills, Docker and Unix/Linux familiarity. SQL or Java knowledge is not necessary
+- **Expected size**: 350 hours
+- **Difficulty**: Hard
+- **Expected outcomes**: An LLM agent that can automatically deploy the DBMS and start SQLancer testing
+- **Potential mentors**: [@suyZhong](https://github.com/suyZhong)
