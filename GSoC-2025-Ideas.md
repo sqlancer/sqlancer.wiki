@@ -96,4 +96,4 @@ The integration should happen while minimizing invasive changes to the existing 
 - **Expected size**: 175 hours
 - **Difficulty**: Medium
 - **Expected outcomes**: Integration of DQE and potentially other automated testing approaches 
-- **Potential mentors**: 
+- **Potential mentors**: [@JensonSung](https://github.com/JensonSung)
