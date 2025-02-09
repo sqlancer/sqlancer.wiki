@@ -49,3 +49,16 @@ Changes in a Postgres version can be reviewed in the release notes (for e.g. in 
 - **Difficulty**: Medium
 - **Expected outcomes**: Support the latest version of Postgres (HEAD branch)
 - **Potential mentors**: [@robins](https://github.com/robins)
+
+## Architecture redesign for SQLancer
+
+SQLancer has undergone efforts to redesign its architecture to improve reusability of test oracles across different database management systems (DBMSes). However, this effort faced challenges due to incorrect assumptions regarding the DBProvider and DBConnection components. For example, the majority of DBMSes have a JDBC implementation, but [CnosDB](https://github.com/sqlancer/sqlancer/tree/main/src/sqlancer/cnosdb/client) does not, requiring the development of a custom client. This means that  common test oracle will not work in such cases.
+
+The goal of this project is to design and implement a common connection mechanism that will standardize how oracles send and receive data from DBMSes. By doing so, we aim to reduce code duplication, simplify the integration of new DBMSes, and facilitate further development in SQLancer. Additionally, we aim to continue the creation of common test oracles, particularly by expanding on the subtypes of Ternary Logic Partitioning ([see implementation for Postgres](https://github.com/sqlancer/sqlancer/tree/main/src/sqlancer/postgres/oracle/tlp)).
+
+
+- **Required skills**: Moderate Java programming skills and Unix/Linux familiarity. SQL knowledge is not necessary
+- **Expected size**: 175 hours
+- **Difficulty**: Medium
+- **Expected outcomes**: A unified connection component and more implementations of common test oracles 
+- **Potential mentors**: [@malwaregarry](https://github.com/malwaregarry)
