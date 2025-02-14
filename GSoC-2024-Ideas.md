@@ -1,3 +1,5 @@
+**SQLancer was not accepted as a GSoC organization in 2024.**
+
 # Contributor Guidance
 
 When reaching out to us, please understand that we might not respond to overly generic messages that could be sent to any of the GSoC organizations. We appreciate specific and informed requests, thoughts, or ideas.
