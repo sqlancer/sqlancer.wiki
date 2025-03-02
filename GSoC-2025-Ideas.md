@@ -97,3 +97,25 @@ The integration should happen while minimizing invasive changes to the existing 
 - **Difficulty**: Medium
 - **Expected outcomes**: Integration of DQE and potentially other automated testing approaches 
 - **Potential mentors**: [@JensonSung](https://github.com/JensonSung)
+
+## Enhancing SQLancer with External Reducer Support
+
+This project aims to improve SQLancer’s test reduction framework by enabling seamless integration of external reducers. Currently, SQLancer includes an experimental delta-debugging approach using `StatementReducer` and `ASTBasedReducer`, but these components are tightly coupled, making it difficult to incorporate alternative reducers. Previously, SQLancer used C-Reduce, which required specifying the test oracle in a script.
+
+To address these limitations, this project will introduce a flexible interface that allows different test reducers to be easily integrated and configured. This will enable SQLancer to support a wider range of database engines while allowing users to switch between reduction strategies as needed. Additionally, the project will refine both the Delta Debugging (DD) and AST-Based Reducer by incorporating Hierarchical Delta Debugging (HDD) as a preprocessing step. This will enable an initial hierarchical grouping of test cases to simplify the input space before applying both DD and AST-based reductions, improving the efficiency and effectiveness of the bug-reduction process.
+
+- **Objectives**:
+    - Develop a modular interface for integrating external reducers.
+    - Improve SQLancer’s existing AST-based reduction and DD with HDD preprocessing.
+    - Enable seamless integration of reducers like C-Reduce and Perses.
+- **Required Skills**: Strong Java and SQL skills are essential and experience with using Git.
+- **Expected size**: Either 175 or 350 hour
+- **Difficulty**: Medium
+- **Expected Outcome**: A flexible and efficient test reduction system in SQLancer, enabling easy integration of external reducers and improving both DD and AST-based reductions through Hierarchical Delta Debugging (HDD).
+- **Potential mentor**: [@kabilanma](https://github.com/KabilanMA)
+
+Additional links:
+* HDD: https://users.cs.northwestern.edu/~robby/courses/395-495-2009-fall/hdd.pdf
+* C-Reduce: https://github.com/csmith-project/creduce
+* Perses: https://github.com/uw-pluverse/perses
+* DD: https://www.debuggingbook.org/html/DeltaDebugger.html
