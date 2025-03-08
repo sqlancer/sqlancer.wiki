@@ -115,6 +115,7 @@ To address these limitations, this project will introduce a flexible interface t
 - **Potential mentor**: [@kabilanma](https://github.com/KabilanMA)
 
 Additional links:
+* Using C-Reduce with SQLancer: https://www.youtube.com/watch?v=vkfdYyn40Qw
 * HDD: https://users.cs.northwestern.edu/~robby/courses/395-495-2009-fall/hdd.pdf
 * C-Reduce: https://github.com/csmith-project/creduce
 * Perses: https://github.com/uw-pluverse/perses
